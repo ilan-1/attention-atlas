@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore neural attention through interactive token flows, heatmaps and worked examples. Compare mechanisms and follow the papers from early alignment to long-context models.">
+<title>Attention Atlas</title>
+<link rel="icon" type="image/svg+xml" href="./atlas.svg">
+<link rel="stylesheet" href="./style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("atlas-theme")||"light"}catch{}</script>
+<script defer src="./content.js"></script>
+<script defer src="./models.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="head">
+  <button class="icon mobile" data-action="menu" aria-controls="side" aria-label="Toggle guide" aria-expanded="false" data-icon="menu"></button>
+  <a class="brand" href="#self-attention"><img src="./atlas.svg" width="33" height="33" alt="">Attention Atlas</a>
+  <nav id="top" aria-label="Main"></nav>
+  <div class="tools">
+    <button class="search" data-action="search" aria-label="Search guide"><span data-icon="search"></span><span>Search</span><kbd>⌘ K</kbd></button>
+    <button class="icon" data-action="theme" aria-label="Toggle dark mode" title="Toggle dark mode"></button>
+    <a class="icon" aria-label="GitHub repository" title="GitHub repository" href="https://github.com/ilan-1/attention-atlas" target="_blank" rel="noopener" data-icon="github"></a>
+  </div>
+</div></header>
+<div class="layout">
+  <div id="shade" data-action="menu"></div>
+  <aside id="side" aria-label="Guide navigation"><nav id="mobile-nav" aria-label="Sections"></nav><div id="side-list"></div></aside>
+  <main id="content" tabindex="-1"><noscript>Enable JavaScript to explore the interactive diagrams.</noscript></main>
+</div>
+<dialog id="finder" aria-label="Search Attention Atlas">
+  <div class="searchline"><span data-icon="search"></span><input type="search" placeholder="Search mechanisms, papers and concepts…" aria-label="Search" id="term" autocomplete="off"><button class="icon" data-action="close" aria-label="Close search" data-icon="x"></button></div>
+  <div id="hits"></div>
+</dialog>
+<dialog id="wide" aria-label="Expanded interactive example"></dialog>
+<div id="toast" role="status"></div>
+</body>
+</html>
